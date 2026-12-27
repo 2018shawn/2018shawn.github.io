@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="yangGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed rounded squircle base -->
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.5" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Yin base circle (R=24) with crisp luminous rim -->
+  <circle cx="32" cy="32" r="24" fill="#0B1120" stroke="url(#yangGrad)" stroke-opacity="0.55" stroke-width="1.6" />
+
+  <!-- Yang flowing half (exact pixel-aligned r=12, R=24) -->
+  <path d="M 32 8 A 12 12 0 0 1 32 32 A 12 12 0 0 0 32 56 A 24 24 0 0 1 32 8 Z" fill="url(#yangGrad)" />
+
+  <!-- Upper eye: bold '<' code chevron -->
+  <polyline points="35.6,15.8 29.8,20.0 35.6,24.2" fill="none" stroke="#0B1120" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Lower eye: bold '>' code chevron in high-contrast icy cyan -->
+  <polyline points="28.4,39.8 34.2,44.0 28.4,48.2" fill="none" stroke="#A5F3FC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
